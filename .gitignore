@@ -1,0 +1,13 @@
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+.env
+model_configs.json
+*.log
+temp_logs/
+Bench/*
+!Bench/test_math.json
+
+/ltbench-data/
+/reports_*.json

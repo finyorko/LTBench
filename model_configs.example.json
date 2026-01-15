@@ -1,0 +1,9 @@
+{
+  "example-model": {
+    "call_method": "openai",
+    "base_url": "https://api.example.com/v1",
+    "api_key": "YOUR_API_KEY",
+    "supports_multimodal": false,
+    "supports_video": false
+  }
+}
